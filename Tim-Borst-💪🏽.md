@@ -1,0 +1,3 @@
+Tim vertelde een verhaal wat mij het beste bij gebleven is. Hij liet veel werk zien en zijn mindset, de mindset was simpel weg JUST DO IT! 
+
+Ja zeggen op alles, ook al zou je misschien niet weten hoe je iets kunt oplossen je kunt het altijd wel uitvinden. Door deze mindset heeft hij dan ook de meeste ervaring opgedaan. Wel merkte hij dat hij overal JA op zegt hij eigenlijk iets te veel deed en niet meer zo zeer front-end deed en vooral design. Dus het is belangrijk om alle kansen te pakken maar wel in de gate houden waar focus je op? 🏆
