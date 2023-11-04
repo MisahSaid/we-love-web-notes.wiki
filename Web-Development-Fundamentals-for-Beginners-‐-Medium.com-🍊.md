@@ -1,0 +1,1 @@
+Hi welkom tot mijn samenvatting van dit article, het was geen we love web maar simpel weg een article die ik tegen ben gekomen met de basis. 
