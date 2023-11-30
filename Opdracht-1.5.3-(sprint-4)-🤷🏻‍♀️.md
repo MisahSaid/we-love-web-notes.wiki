@@ -27,7 +27,7 @@ Ook vond ik het fijn om hata HTML te lezen dit komt omdat zij comments heeft gep
 ***
 
 ### [Kaan](https://github.com/KaanKalmi/) 🚀
-Wauw! Op het eerste gezicht was ik al onder de indruk door Kaan zijn account zelf, het oogt erg professioneel (dit is niet perse deel van de opdracht maar wilde het wel gezellig delen!) 🤯
+Wauw! Op het eerste gezicht was ik al onder de indruk door Kaan zijn account zelf, het oogt erg professioneel (dit is niet perse deel van de opdracht maar wilde het wel gezellig delen!) 🤯. Wat ik van hem kan leren is een klein beetje meer (in dit geval je wiki profile aanpassen) is een heel groot verschil que eerste indruk.
 
 ![Screenshot 2023-11-14 at 20 25 30](https://github.com/MisahSaid/we-love-web-notes/assets/144008464/381b39f3-a336-4854-a298-d842a08ff446)
 
@@ -42,3 +42,43 @@ In mijn ogen ookwel de code Godin haha! Nette HTML en CSS, ik zag gelijk al dat 
 
 ![Screenshot 2023-11-14 at 20 39 55](https://github.com/MisahSaid/we-love-web-notes/assets/144008464/af3d046e-b553-4ad7-8dd0-93716910e60f)
 
+Wat ik heb geleerd van Gita is het gebruik maken van --root. Waar gebruik je het voor ook gebruik ik vaak stiekem haar code van deze opdracht als cheat sheet. "is er iets wat Gita heeft gedaan wat ik ook kan toepassen?" 
+
+
+***
+
+## Jason 🏂
+CSS, wat valt mij op? ik zag in zijn CSS *& staan, zelf weet ik niet wat dat betekent:
+```js
+    & a {
+      
+      padding: 1.0em 0.5em 1.4em 0.5em;
+      text-decoration: none;
+      font-size: 1.3em;
+      color: #010101;
+      display: block;
+      
+    }
+    & a:hover {
+      color: #1eaf51;
+    }
+  }
+
+```
+Ook heeft Jason gebruik gemaakt van childeren:
+```js
+  main article:nth-child(1){
+    grid-area: a;
+  }
+  main article:nth-child(2){
+    grid-area: b;
+  }
+  main article:nth-child(3){
+    grid-area: c;
+  } 
+```
+2 dingen die ik zelf nog niet toepas maar zeker wel wil gaan toepassen. 
+1. "&" ampersand-teken;
+1. en het gebruik maken van childeren.
+
+*wat is "&" ook wel ampersand-teken: ampersand-teken wordt gebruikt om de huidige selector te verwijzen, wat handig is bij het maken van geneste regels of het toepassen van stijlen op een specifieke staat van  een element (bijvoorbeeld :hover). 😉
