@@ -82,3 +82,10 @@ Ook heeft Jason gebruik gemaakt van childeren:
 1. en het gebruik maken van childeren.
 
 *wat is "&" ook wel ampersand-teken: ampersand-teken wordt gebruikt om de huidige selector te verwijzen, wat handig is bij het maken van geneste regels of het toepassen van stijlen op een specifieke staat van  een element (bijvoorbeeld :hover). 😉
+
+
+***
+
+
+## Wat ik wel doe maar andere misschien minder! 🤷🏻‍♀️
+Ik merkte dat ik best wel leuk documenteer, ik ga der namelijk ook vanuit dat iemand anders het leest & het lieft niet dood gaat van verveling of in slaap valt. Ik denk dat vele andere misschien kun werk iets persoonlijker kunnen maken door bijvoorbeeld een andere tone of voice te gebruiken of manier van schrijven om hen documentatie weer te geven! 
